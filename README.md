@@ -2,6 +2,20 @@
 
 A vehicle-auction application with a React frontend and a Node.js/Express backend.
 
+## Preview
+
+### Browse vehicles
+
+![Vehicle auction home page](docs/images/vehicle-auction-home.png)
+
+### Vehicle details and bidding
+
+![Vehicle details and bidding page](docs/images/vehicle-details.png)
+
+### List a vehicle for auction
+
+![Sell your vehicle page](docs/images/sell-vehicle.png)
+
 ## Requirements
 
 - Node.js and npm
